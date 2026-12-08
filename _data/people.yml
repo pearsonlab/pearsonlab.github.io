@@ -61,6 +61,19 @@ postdocs:
       He is currently into deep generative models (diffusion-/flow-based) and
       causal representation learning.
 
+  - name: Kendall Butler
+    title: Postdoc
+    current: true
+    image: https://scholars.duke.edu/profile-images/full/1606509.jpg
+    email: kendall.butler@duke.edu
+    desc: >-
+      Kendall is a postdoc working on a collaborative project with the Pearson
+      Lab at NYU and the Carreira-Rosario Lab at Duke. He graduated from Drexel
+      University with a PhD, where his dissertation focused on modeling traveling
+      waves in networks of spiking neurons. His current research focuses on modeling
+      developmental activity in the Drosophila embryo. Outside of the lab, Kendall
+      likes to listen to music, bake plant-based desserts, write poetry, and play video games.
+
   - name: Jeff MacInnes
     current: false
     url: http://www.jeffmacinnes.com/
