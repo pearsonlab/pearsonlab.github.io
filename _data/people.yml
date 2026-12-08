@@ -90,23 +90,6 @@ postdocs:
     years: 2019-2025
 
 graduate_students:
-  - name: Trevor Alston
-    title: Neurobiology PhD Student
-    current: false
-    image: /images/Trevor.jpg
-    github: https://github.com/Trevorules
-    email: trevor.alston@duke.edu
-    linkedin: https://www.linkedin.com/in/trevor-alston
-    url: https://trevoralston.com
-    years: 2020-2026
-    desc: >-
-      Trevor is a sixth-year Neurobiology graduate student at Duke
-      University. He holds two Biomedical Engineering Degrees; he received
-      his BS degree from Rutgers University and his MS degree from
-      Northwestern University. His research interest is in Neuroengineering
-      and brain-related technologies. Outside of the lab he likes hanging
-      out with friends, playing games, and watching TV.
-
   - name: David St-Amand
     title: Neurobiology Graduate Student
     image: https://scholars.duke.edu/file/i6468953/image_6468953.JPG
@@ -237,6 +220,23 @@ graduate_students:
       and memory of sequences. Outside of the lab he loves cooking and
       exercising, and occasionally plays the xiao (Chinese flute).
     outcome: Tencent Interactive Entertainment Group
+
+  - name: Trevor Alston
+    title: Neurobiology PhD Student
+    current: false
+    image: /images/Trevor.jpg
+    github: https://github.com/Trevorules
+    email: trevor.alston@duke.edu
+    linkedin: https://www.linkedin.com/in/trevor-alston
+    url: https://trevoralston.com
+    years: 2020-2026
+    desc: >-
+      Trevor is a sixth-year Neurobiology graduate student at Duke
+      University. He holds two Biomedical Engineering Degrees; he received
+      his BS degree from Rutgers University and his MS degree from
+      Northwestern University. His research interest is in Neuroengineering
+      and brain-related technologies. Outside of the lab he likes hanging
+      out with friends, playing games, and watching TV.
 
 
 research_associates:
