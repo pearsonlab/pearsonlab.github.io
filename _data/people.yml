@@ -74,6 +74,19 @@ postdocs:
       developmental activity in the Drosophila embryo. Outside of the lab, Kendall
       likes to listen to music, bake plant-based desserts, write poetry, and play video games.
 
+  - name: Olenka Jain
+    title: Postdoc
+    current: true
+    image: https://www.simonsfoundation.org/wp-content/uploads/2026/10/olenka-jain-1024x1024.jpeg
+    email: ojain@flatironinstitute.org
+    desc: >- 
+      Olenka Jain is a postdoc at the Center for Computational Biology, Flatiron Institute, 
+      working on larval behavior and locomotion through development. Olenka received her B.A. in Physics from 
+      Harvard University, working in the lab of Daniel Needleman. She completed her doctoral work 
+      on problems of oocyte development, specifically those involving cytoplasmic streaming,
+      at Princeton University in the Biophysics program under the guidance of Stanislav Shvartsman and Michael Shelley. 
+      Outside of lab, Olenka is often with her kittens, searching for owls in Central Park, or singing with her choir.
+
   - name: Jeff MacInnes
     current: false
     url: http://www.jeffmacinnes.com/
